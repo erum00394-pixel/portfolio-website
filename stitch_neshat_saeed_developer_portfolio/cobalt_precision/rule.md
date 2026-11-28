@@ -1,0 +1,4 @@
+# Design System Rules — Neshat Saeed
+- **Aesthetic & Layout:** Clean light-mode architectural minimalism (Linear/Vercel style) on `#FFFFFF` / `#F8FAFC` surfaces with `1px solid #E2E8F0` hairline borders, `1280px` max-width, and `8px`–`16px` rounded corners.
+- **Colors & Typography:** Use Deep Cobalt (`#2563EB`) for primary actions, Electric Indigo (`#4F46E5`) for hover gradients, and Emerald Teal (`#0D9488`) strictly for live status badges. Pair `Plus Jakarta Sans` headings (`#0F172A`), `Inter` body (`#334155`), and `JetBrains Mono` for tags/code.
+- **Strict Anti-Patterns:** No dark-mode-only themes, neon grids, retro terminals, or heavy drop shadows.

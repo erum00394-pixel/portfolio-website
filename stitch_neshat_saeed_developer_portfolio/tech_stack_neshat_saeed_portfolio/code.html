@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface":"#faf8ff","tertiary-fixed":"#89f5e7","surface-variant":"#dae2fd","surface-container-high":"#e2e7ff","tertiary-container":"#007b71","on-surface":"#131b2e","outline-variant":"#c3c6d7","on-secondary":"#ffffff","on-primary-fixed":"#00174b","primary-container":"#2563eb","primary-fixed":"#dbe1ff","surface-container":"#eaedff","inverse-on-surface":"#eef0ff","on-error":"#ffffff","secondary-fixed-dim":"#c3c0ff","on-secondary-fixed":"#0f0069","surface-bright":"#faf8ff","on-tertiary":"#ffffff","on-primary-container":"#eeefff","on-primary":"#ffffff","outline":"#737686","on-secondary-container":"#fffbff","on-tertiary-container":"#b3fff3","secondary-fixed":"#e2dfff","tertiary-fixed-dim":"#6bd8cb","surface-container-lowest":"#ffffff","on-background":"#131b2e","tertiary":"#006058","primary-fixed-dim":"#b4c5ff","background":"#faf8ff","error-container":"#ffdad6","primary":"#004ac6","secondary":"#4b41e1","error":"#ba1a1a","on-tertiary-fixed-variant":"#005049","on-secondary-fixed-variant":"#3323cc","surface-container-low":"#f2f3ff","secondary-container":"#645efb","surface-tint":"#0053db","surface-dim":"#d2d9f4","on-surface-variant":"#434655","inverse-primary":"#b4c5ff","inverse-surface":"#283044","on-tertiary-fixed":"#00201d","on-error-container":"#93000a","surface-container-highest":"#dae2fd","on-primary-fixed-variant":"#003ea8"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","margin-mobile":"1.25rem","space-xs":"0.25rem","margin":"2rem","space-xl":"2.5rem","gutter":"1.5rem","space-sm":"0.5rem","space-md":"1rem","gutter-mobile":"1rem"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"code-md":["JetBrains Mono"],"headline-2xl-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"label-caps":["JetBrains Mono"],"body-lg":["Inter"],"body-md":["Inter"],"headline-2xl":["Plus Jakarta Sans"],"code-sm":["JetBrains Mono"],"headline-xl":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"code-md":["14px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-2xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0","fontWeight":"400"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0","fontWeight":"400"}],"headline-2xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"code-sm":["12px",{"lineHeight":"18px","letterSpacing":"0","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.025em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><img alt="Neshat Saeed Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCvMqawDZBvwvVlI4F9npfQnncgvwmSeTU4jnW2TFr-Gs8zIGp7j9oZpXwcxYRWbZh4j4OfYry9fq6lBX-CwgECIBpoTomlUnZwDLsnSLyoXH7OQ87qhXYiPlAbc7uBF4mw68l983fz1NcGNOw6syoDdYY5lz87L_D58rqOOvB1vB3dGyMQ4WwFitMvzpI89dX-oa8t9zHw4M6XeoR0wBqOEd-1XWuhIhhFN7refqei"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none group-hover:text-primary transition-colors">Neshat Saeed</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider mt-0.5">Full-Stack &amp; Systems</span></div></a><div class="hidden xl:flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container border border-surface-variant/40"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-container"></span></span><span class="font-code-sm text-code-sm text-tertiary">Available for new opportunities</span></div></div><nav class="hidden md:flex items-center gap-1 p-1 bg-surface-container-low rounded-xl" data-active-classes="bg-surface-container-high text-primary font-headline-sm"><a class="px-space-md py-1.5 rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="home" href="#">Home</a><a class="px-space-md py-1.5 rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="projects" href="#">Projects</a><a aria-current="page" class="px-space-md py-1.5 rounded-lg transition-all bg-surface-container-high text-primary font-headline-sm" data-path="tech-stack" href="#">Tech Stack</a><a class="px-space-md py-1.5 rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="experience" href="#">Experience</a><a class="px-space-md py-1.5 rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="about" href="#">About</a></nav><div class="flex items-center gap-space-sm"><div class="hidden lg:flex items-center gap-1"><a aria-label="Developer Repositories" class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-lg hover:bg-surface-container" href="#" title="Source Repository"><span class="material-symbols-outlined text-lg">terminal</span></a><a aria-label="Professional Network" class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-lg hover:bg-surface-container" href="#" title="Professional Profile"><span class="material-symbols-outlined text-lg">share</span></a></div><a class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary-container text-white font-headline-sm text-headline-sm text-sm font-semibold transition-all shadow-sm hover:-translate-y-0.5 active:translate-y-0" data-path="contact" href="#" style="background: linear-gradient(135deg, rgb(37, 99, 235), rgb(29, 78, 216)); border-color: rgba(96, 165, 250, 0.4); box-shadow: rgba(37, 99, 235, 0.35) 0px 4px 14px 0px;">Get in Touch</a></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Subtle Architectural Grid Background Ambience -->
+<div class="relative w-full overflow-hidden bg-surface">
+<div class="absolute -top-40 right-1/4 w-96 h-96 rounded-full bg-primary-fixed/25 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/3 -left-20 w-80 h-80 rounded-full bg-secondary-fixed/20 blur-3xl pointer-events-none"></div>
+<!-- Header Section -->
+<section class="max-w-7xl mx-auto px-margin pt-space-xl pb-space-lg w-full relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg pb-space-xl">
+<div class="max-w-3xl flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">System Capabilities · 2025 Ledger</span>
+</div>
+<h1 class="font-headline-2xl text-headline-2xl text-on-surface tracking-tight">Technology Stack &amp; Engineering Toolbelt</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            Pragmatic, battle-tested tools and frameworks chosen for runtime efficiency, maintainability, and developer velocity.
+          </p>
+</div>
+<!-- Telemetry Pill / Stats -->
+<div class="flex flex-row md:flex-col gap-3 shrink-0 bg-surface-container-low p-4 rounded-xl shadow-sm">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">speed</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Runtime P99</p>
+<p class="font-code-md text-code-md text-on-surface font-semibold">&lt; 14ms Latency</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-xl">verified_user</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Type Strictness</p>
+<p class="font-code-md text-code-md text-on-surface font-semibold">100% Schema-Safe</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Skill Matrix Section -->
+<section class="max-w-7xl mx-auto px-margin pb-space-xl w-full relative z-10">
+<div class="flex items-center justify-between mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-code-sm text-code-sm text-primary px-2 py-0.5 rounded bg-surface-container-high font-semibold">01</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Domain Competency Matrix</h2>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase hidden sm:inline-block">Continuous Production Readiness</span>
+</div>
+<!-- Bento Grid for Categories -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Core Languages (Detailed Progress Cards) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-2xl">code_blocks</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Languages</h3>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">5 Primary Runtimes</span>
+</div>
+<!-- Language Progress Items -->
+<div class="space-y-4">
+<!-- TypeScript -->
+<div class="flex flex-col gap-1.5 p-3 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface text-base">TypeScript</span>
+<span class="font-label-caps text-label-caps text-primary bg-primary-fixed/50 px-2 py-0.5 rounded">Expert</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">5+ yrs</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-700" style="width: 96%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Generics mastery, strict AST transforms, isomorphic architectures, compile-time validation.</p>
+</div>
+<!-- Go (Golang) -->
+<div class="flex flex-col gap-1.5 p-3 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface text-base">Go (Golang)</span>
+<span class="font-label-caps text-label-caps text-tertiary-container bg-tertiary-fixed/60 px-2 py-0.5 rounded">Advanced</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">3+ yrs</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full transition-all duration-700" style="width: 84%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Goroutine pipelines, non-blocking multiplexing, low memory allocs, production microservices.</p>
+</div>
+<!-- SQL -->
+<div class="flex flex-col gap-1.5 p-3 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface text-base">SQL (Relational/Analytic)</span>
+<span class="font-label-caps text-label-caps text-primary bg-primary-fixed/50 px-2 py-0.5 rounded">Expert</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">6+ yrs</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-700" style="width: 92%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Query execution plan tuning, multi-table index stratification, recursive CTEs, partitioning.</p>
+</div>
+<!-- Rust -->
+<div class="flex flex-col gap-1.5 p-3 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface text-base">Rust</span>
+<span class="font-label-caps text-label-caps text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Proficient</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">2 yrs</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all duration-700" style="width: 68%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Wasm module compilation, memory-safe parsers, Tokio async primitives, high-throughput workers.</p>
+</div>
+<!-- Python -->
+<div class="flex flex-col gap-1.5 p-3 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface text-base">Python</span>
+<span class="font-label-caps text-label-caps text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded">Proficient</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">4 yrs</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all duration-700" style="width: 74%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">FastAPI, data manipulation, machine learning integration bridges, pipeline automation.</p>
+</div>
+</div>
+</div>
+<!-- Code Verification Excerpt -->
+<div class="bg-inverse-surface text-inverse-on-surface p-space-md rounded-xl shadow-md">
+<div class="flex items-center justify-between mb-3 pb-2 border-b-0">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary-fixed"></span>
+<span class="font-code-sm text-code-sm text-outline-variant ml-2">contract.ts</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary-fixed font-semibold">Strict Bounds</span>
+</div>
+<pre class="font-code-sm text-code-sm overflow-x-auto leading-relaxed text-inverse-on-surface"><code><span class="text-tertiary-fixed">type</span> <span class="text-primary-fixed">StrictResult</span>&lt;<span class="text-tertiary-fixed">T</span>, <span class="text-tertiary-fixed">E</span> <span class="text-tertiary-fixed">= Error</span>&gt; = 
+  | { ok: <span class="text-tertiary-fixed">true</span>; data: <span class="text-tertiary-fixed">T</span>; error: <span class="text-tertiary-fixed">never</span>; meta: <span class="text-primary-fixed">TraceContext</span> }
+  | { ok: <span class="text-tertiary-fixed">false</span>; data: <span class="text-tertiary-fixed">never</span>; error: <span class="text-tertiary-fixed">E</span>; meta: <span class="text-primary-fixed">TraceContext</span> };</code></pre>
+</div>
+</div>
+<!-- Right Column: Domains (Frontend, Backend, Data, Cloud) -->
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Frontend & Client -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<div class="p-2 rounded-lg bg-primary-fixed text-primary">
+<span class="material-symbols-outlined text-xl">devices</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Frontend &amp; Client</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Performant React Ecosystem</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                SSR/SSG orchestration, zero-layout-shift UI systems, fine-grained state management, and real-time duplex client streams.
+              </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">React 19</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Next.js</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Remix</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Tailwind CSS</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Zustand</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">React Query</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">WebAssembly</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">WebSockets</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Storybook</span>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between text-on-surface-variant text-xs">
+<span class="font-code-sm text-code-sm">Render Budget</span>
+<span class="font-code-sm text-code-sm font-semibold text-primary">Core Web Vitals &gt; 98</span>
+</div>
+</div>
+<!-- Backend & Microservices -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<div class="p-2 rounded-lg bg-tertiary-fixed text-tertiary-container">
+<span class="material-symbols-outlined text-xl">hub</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Backend Services</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Distributed Systems</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                Polyglot microservice boundaries, binary RPC streaming protocols, resilient API gateways, and asynchronous workers.
+              </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Node.js</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">NestJS</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Go (net/http, Gin)</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Fiber</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">gRPC</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Protocol Buffers</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">GraphQL</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">RESTful APIs</span>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between text-on-surface-variant text-xs">
+<span class="font-code-sm text-code-sm">Network Overhead</span>
+<span class="font-code-sm text-code-sm font-semibold text-tertiary-container">Protobuf -65% payload</span>
+</div>
+</div>
+<!-- Data & Storage -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<div class="p-2 rounded-lg bg-surface-variant text-primary">
+<span class="material-symbols-outlined text-xl">database</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Data &amp; Persistence</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">ACID, Cache &amp; Analytics</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                Hybrid OLTP and OLAP architectures, strict transactional boundaries, high-throughput write-ahead logging, and streaming events.
+              </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">PostgreSQL</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Redis (Pub/Sub)</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Apache Kafka</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">DynamoDB</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">TimescaleDB</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">ClickHouse</span>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between text-on-surface-variant text-xs">
+<span class="font-code-sm text-code-sm">Persistence Design</span>
+<span class="font-code-sm text-code-sm font-semibold text-primary">Zero Write-Loss Targets</span>
+</div>
+</div>
+<!-- Cloud, DevOps & Infrastructure -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<div class="p-2 rounded-lg bg-secondary-fixed text-secondary">
+<span class="material-symbols-outlined text-xl">cloud_sync</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cloud &amp; DevOps</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Infrastructure as Code</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                Declarative cloud topologies, containerized orchestration, automated deployment canaries, and real-time observability.
+              </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Docker</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Kubernetes</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">AWS (ECS, Lambda, SQS)</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Terraform</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">GitHub Actions</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Prometheus</span>
+<span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface">Grafana</span>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-between text-on-surface-variant text-xs">
+<span class="font-code-sm text-code-sm">Deployment Reliability</span>
+<span class="font-code-sm text-code-sm font-semibold text-secondary">Immutable Rollbacks</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Architecture & System Design Section -->
+<section class="max-w-7xl mx-auto px-margin pb-space-xl w-full relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg">
+<div>
+<div class="flex items-center gap-space-sm mb-1">
+<span class="font-code-sm text-code-sm text-primary px-2 py-0.5 rounded bg-surface-container-high font-semibold">02</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">System Design &amp; Architectural Patterns</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Patterns refined through live incident management and high-volume data ingestions.</p>
+</div>
+<div class="mt-4 md:mt-0 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-label-caps text-label-caps text-tertiary uppercase">In Active Production Deployments</span>
+</div>
+</div>
+<!-- 6-Card Deck -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Pattern 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-code-sm text-code-sm text-primary bg-primary-fixed/40 px-2 py-0.5 rounded">ASYNC STREAMING</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors text-xl">cycle</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Event-Driven Architecture</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Decoupled producer-consumer pipelines using Apache Kafka and Redis streams. Exactly-once processing logic with dead-letter queue recovery mechanisms.
+            </p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="font-code-sm text-code-sm">Isolation Level</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">Loose Coupling</span>
+</div>
+</div>
+<!-- Pattern 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-code-sm text-code-sm text-secondary bg-secondary-fixed/40 px-2 py-0.5 rounded">DATA SEGREGATION</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors text-xl">alt_route</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">CQRS &amp; Event Sourcing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Bifurcated Command and Query models to optimize heavy aggregate computations without bottlenecking high-frequency write transactions.
+            </p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="font-code-sm text-code-sm">Read/Write Model</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">Asymmetric Sync</span>
+</div>
+</div>
+<!-- Pattern 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-code-sm text-code-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded">HORIZONTAL SCALE</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-tertiary-container transition-colors text-xl">call_split</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Sharding &amp; Read Replicas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Consistent hashing partition keys with read pool distributing. Dynamic connection pooling preventing connection exhaustion under burst spikes.
+            </p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="font-code-sm text-code-sm">Replication Lag</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">&lt; 50ms Target</span>
+</div>
+</div>
+<!-- Pattern 4 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-code-sm text-code-sm text-primary bg-primary-fixed/40 px-2 py-0.5 rounded">RESILIENCE</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors text-xl">shield</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Rate Limiting &amp; Circuit Breakers</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Token bucket and sliding window rate limiting at API edges. Automated three-state circuit breakers preventing cascading downstream outages.
+            </p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="font-code-sm text-code-sm">Fail-Open Grace</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">Graceful Degrade</span>
+</div>
+</div>
+<!-- Pattern 5 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-code-sm text-code-sm text-secondary bg-secondary-fixed/40 px-2 py-0.5 rounded">DATA INTEGRITY</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors text-xl">sync_lock</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Optimistic Concurrency Control</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Version-stamped document mutations to avoid heavy distributed database locks. Clean client conflict-resolution flows for seamless multi-user collaboration.
+            </p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="font-code-sm text-code-sm">Contention Strategy</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">CAS Replay</span>
+</div>
+</div>
+<!-- Pattern 6 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-code-sm text-code-sm text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded">DEPLOYMENT CONTINUITY</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-tertiary-container transition-colors text-xl">published_with_changes</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Zero-Downtime Deployments</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Blue-green transitions, canary rollout telemetry thresholds, and backward-compatible database migrations using the Expand-Contract method.
+            </p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="font-code-sm text-code-sm">Availability SLA</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">99.99% Uptime</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Engineering Decision Framework Section -->
+<section class="max-w-7xl mx-auto px-margin pb-space-xl w-full relative z-10">
+<div class="bg-surface-container-low p-space-lg md:p-space-xl rounded-2xl shadow-sm">
+<div class="max-w-3xl mb-space-lg">
+<div class="flex items-center gap-space-sm mb-2">
+<span class="font-code-sm text-code-sm text-primary px-2 py-0.5 rounded bg-surface-container-high font-semibold">03</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Engineering Decision Framework</h2>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            How I evaluate technology before writing a single line of production code. Avoiding hype cycles to build resilient long-term assets.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Pillar 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<span class="font-code-sm text-code-sm text-on-surface-variant mb-3 block">PRINCIPIUM I</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Boring Tech for Core Truths</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Core monetary transactions and critical business state belong in proven engines (PostgreSQL, mature relational layers) where failure modes are well-understood.
+              </p>
+</div>
+<div class="mt-4 pt-3 text-primary font-code-sm text-code-sm font-semibold">
+              Predictable Failure Modes
+            </div>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<span class="font-code-sm text-code-sm text-on-surface-variant mb-3 block">PRINCIPIUM II</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Progressive Optimization</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Avoid premature complexity. Build single robust services first; decouple into microservices or distributed queues only when real operational pressure demands it.
+              </p>
+</div>
+<div class="mt-4 pt-3 text-secondary font-code-sm text-code-sm font-semibold">
+              Profile Before Refactor
+            </div>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<span class="font-code-sm text-code-sm text-on-surface-variant mb-3 block">PRINCIPIUM III</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Ergonomic DevDX</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                A system is only as sound as its contributors can keep it. Painless local Docker environments, deterministic mocks, and automated CI pipelines are mandatory.
+              </p>
+</div>
+<div class="mt-4 pt-3 text-tertiary-container font-code-sm text-code-sm font-semibold">
+              Sub-Minute Test Loops
+            </div>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<span class="font-code-sm text-code-sm text-on-surface-variant mb-3 block">PRINCIPIUM IV</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Strong Typing &amp; Schemas</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                All ingress, internal messaging, and egress boundaries must have strict schemas (Zod, Protobuf, TypeScript AST). Runtime guesswork is treated as technical debt.
+              </p>
+</div>
+<div class="mt-4 pt-3 text-primary font-code-sm text-code-sm font-semibold">
+              Zero Unvalidated Boundaries
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Architecture Visual Blueprint / Micro-Interactive Metric -->
+<section class="max-w-7xl mx-auto px-margin pb-space-xl w-full relative z-10">
+<div class="bg-inverse-surface text-inverse-on-surface rounded-2xl p-space-lg md:p-space-xl shadow-lg relative overflow-hidden">
+<div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg">
+<div class="max-w-2xl flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-tertiary-fixed tracking-widest uppercase">Benchmark Simulation</span>
+<h3 class="font-headline-lg text-headline-lg text-inverse-on-surface">High-Concurrency Throughput Model</h3>
+<p class="font-body-md text-body-md text-outline-variant">
+              Synthetic performance under simulated 25,000 req/sec ingress on Go backend microservices coupled with Redis cache clustering and connection pooling.
+            </p>
+</div>
+<!-- Metric Display Blocks -->
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 w-full lg:w-auto">
+<div class="bg-inverse-on-surface/5 p-4 rounded-xl backdrop-blur-sm">
+<span class="font-code-sm text-code-sm text-outline-variant block">Throughput</span>
+<span class="font-headline-lg text-headline-lg text-inverse-on-surface font-bold">25.4k</span>
+<span class="font-label-caps text-label-caps text-tertiary-fixed block mt-1">Req / Sec</span>
+</div>
+<div class="bg-inverse-on-surface/5 p-4 rounded-xl backdrop-blur-sm">
+<span class="font-code-sm text-code-sm text-outline-variant block">Avg P99</span>
+<span class="font-headline-lg text-headline-lg text-inverse-on-surface font-bold">11.8ms</span>
+<span class="font-label-caps text-label-caps text-primary-fixed block mt-1">SLA Compliant</span>
+</div>
+<div class="bg-inverse-on-surface/5 p-4 rounded-xl backdrop-blur-sm col-span-2 sm:col-span-1">
+<span class="font-code-sm text-code-sm text-outline-variant block">Packet Drop</span>
+<span class="font-headline-lg text-headline-lg text-tertiary-fixed font-bold">0.000%</span>
+<span class="font-label-caps text-label-caps text-inverse-on-surface/60 block mt-1">Zero Discard</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Contact Call to Action Section -->
+<section class="max-w-7xl mx-auto px-margin pb-space-xl w-full relative z-10">
+<div class="bg-surface-container-lowest p-space-lg md:p-space-xl rounded-2xl shadow-sm text-center flex flex-col items-center justify-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high mb-space-sm">
+<span class="material-symbols-outlined text-primary text-base">forum</span>
+<span class="font-label-caps text-label-caps text-primary uppercase">Collaborative Engineering</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface max-w-2xl mb-space-sm">
+          Building a high-load platform or refactoring existing architecture?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-space-lg leading-relaxed">
+          Let’s discuss real trade-offs, capacity planning, distributed transactions, or engineering team standards.
+        </p>
+<div class="flex flex-col sm:flex-row items-center gap-space-md">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg text-white font-headline-sm text-headline-sm text-base font-semibold shadow-md transition-all hover:-translate-y-0.5 active:translate-y-0" data-path="contact" href="#" style="background: linear-gradient(135deg, rgb(37, 99, 235), rgb(29, 78, 216)); box-shadow: rgba(37, 99, 235, 0.35) 0px 4px 18px 0px;">
+<span>Discuss System Architecture</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-low text-on-surface font-headline-sm text-headline-sm text-base font-semibold transition-all hover:bg-surface-container active:translate-y-0" data-path="projects" href="#">
+<span>Inspect Projects</span>
+<span class="material-symbols-outlined text-lg">terminal</span>
+</a>
+</div>
+</div>
+</section>
+</div>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-1px_6px_rgba(0,0,0,0.02)] mt-space-xl"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg pb-space-lg"><div class="flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><img alt="Neshat Saeed Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCvMqawDZBvwvVlI4F9npfQnncgvwmSeTU4jnW2TFr-Gs8zIGp7j9oZpXwcxYRWbZh4j4OfYry9fq6lBX-CwgECIBpoTomlUnZwDLsnSLyoXH7OQ87qhXYiPlAbc7uBF4mw68l983fz1NcGNOw6syoDdYY5lz87L_D58rqOOvB1vB3dGyMQ4WwFitMvzpI89dX-oa8t9zHw4M6XeoR0wBqOEd-1XWuhIhhFN7refqei"/><span class="font-headline-sm text-headline-sm text-on-surface">Neshat Saeed</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Engineering clean, resilient full-stack systems with architectural rigor and performant execution.</p></div><div class="flex flex-wrap gap-2"><span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface-variant">TypeScript</span><span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface-variant">React</span><span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface-variant">Node.js</span><span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface-variant">PostgreSQL</span><span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface-variant">Go</span><span class="font-code-sm text-code-sm px-2.5 py-1 rounded bg-surface-container text-on-surface-variant">Distributed Systems</span></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-md"><span class="font-code-sm text-code-sm text-on-surface-variant">© 2025 Neshat Saeed. Built with precision.</span><div class="flex items-center gap-space-md"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="projects" href="#">Projects</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="tech-stack" href="#">Tech Stack</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="experience" href="#">Experience</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="about" href="#">About</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></div></div></div></footer>
+</body></html>
